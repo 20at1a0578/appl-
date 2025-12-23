@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; background: #f4f6f8; padding: 20px; }
+h2 { text-align: center; }
+form, table { background: #fff; padding: 15px; border-radius: 8px; margin-bottom: 20px; }
+label { font-weight: bold; display: block; margin-top: 10px; }
+input, select { width: 100%; padding: 8px; margin-top: 5px; }
+button { padding: 10px 15px; margin-top: 15px; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+th { background: #222; color: #fff; }
+button { margin: 2px; }
